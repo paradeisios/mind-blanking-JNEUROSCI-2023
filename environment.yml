@@ -1,0 +1,17 @@
+name: fmri_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python==3.10
+  - pandas
+  - nipype
+  - nibabel
+  - jupyterlab
+  - pip
+  - openneuro-py
+  - networkx==2.7
+  - scipy==1.8.1
+  - graphviz
+  
+prefix: /home/boulakispar/anaconda3/envs/fmri
